@@ -1,18 +1,10 @@
 ### 김동규 · Backend Developer
 
 Commerce · 상품/재고 시스템 
-2025.03 ~ 
 
 <br>
+2025.03 ~ 
 
-#### 📌 What I've built
-
-| | |
-|---|---|
-| **레거시 단독 마이그레이션** | Java 1.6 · Seasar2 → Java 21 · Spring Boot · PostgreSQL<br>신규 기능 개발 리드타임 50% 단축 (1주 → 2\~3일) |
-| **DBMS 선정 검증** | PostgreSQL vs MySQL 을 동일 조건에서 직접 측정<br>동시 재고차감 lost update — MySQL 257건 / PostgreSQL 0건 |
-| **대용량 적재 성능 개선** | JDBC Batch 재설계로 8만 건 적재 5분 → 20\~30초 (90% 단축)<br>100만 건 부하 테스트로 선형 확장성 검증 |
-| **연동 아키텍처 비동기 전환** | 스케줄러 폴링 → RabbitMQ<br>재시도 · DLQ 격리 · 멱등 처리로 장애 시 유실 제거 |
 
 <br>
 
