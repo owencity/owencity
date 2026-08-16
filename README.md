@@ -1,6 +1,7 @@
 ### 김동규 · Backend Developer
 
-2025.03 ~ 유통업 개발팀 근무 중
+Commerce · 상품/재고 시스템 
+2025.03 ~ 
 
 <br>
 
