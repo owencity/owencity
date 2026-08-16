@@ -1,10 +1,5 @@
 ### 김동규 · Backend Developer
 
-Commerce · 상품/재고 시스템 
-
-<br>
-2025.03 ~ 
-
 
 <br>
 
