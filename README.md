@@ -4,7 +4,7 @@
 
 [포트폴리오](https://www.devkdk.com)
 
-<br>
+<!-- <br>
 
 #### 🔨 Skills
 
@@ -38,4 +38,4 @@
 
 #### 📮 Contact
 
-skyko6530@gmail.com
+skyko6530@gmail.com -->
