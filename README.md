@@ -1,8 +1,8 @@
 ### 김동규 · Backend Developer
 
-**[개인 사이트 · 블로그 →](https://owencity.github.io/)**
+**[블로그 →](https://owencity.github.io/)**
 
-[포트폴리오](https://www.devkdk.com)
+[개인사이트](https://www.devkdk.com)
 
 <!-- <br>
 
